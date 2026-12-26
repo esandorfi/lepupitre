@@ -1,6 +1,6 @@
 # Documentation Status Ledger
 
-Snapshot date: 2026-03-09
+Snapshot date: 2026-12-26
 
 This file tracks what is canonical, proposal-only, and archived.
 
@@ -54,7 +54,7 @@ This file tracks what is canonical, proposal-only, and archived.
 | [spec/active/ui/SPEC-UI-RUNTIME-INPUT-CONTRACT.md](../spec/active/ui/SPEC-UI-RUNTIME-INPUT-CONTRACT.md) | Runtime composable input contract refactor proposal | accepted | UI/Maintainers | Keep orchestration module test obligations, route-helper composition policy, and page-scoped composable topology enforced for newly touched modules |
 | [spec/active/ui/SPEC-UI-HELP-CONTEXTUAL-ASSISTANCE.md](../spec/active/ui/SPEC-UI-HELP-CONTEXTUAL-ASSISTANCE.md) | Help/onboarding architecture proposal | proposed | UI/Product | Keep as proposal for now |
 | [spec/active/help-content/](../spec/active/help-content/) | Help/onboarding editorial drafts | in_progress | Product | Keep `desktop/ui/src/content/help/` synchronized with active markdown drafts |
-| [spec/active/site/github-pages.md](../spec/active/site/github-pages.md) | Project website + GitHub Pages proposal | in_progress | Product/Engineering | Keep Astro website and Pages workflow aligned with release asset contract |
+| [spec/active/site/github-pages.md](../spec/active/site/github-pages.md) | Project website: three-part home page (Desktop, PHOTO, OPS) + GitHub Pages | in_progress | Product/Engineering | Replace the stand-in PHOTO picture; keep Astro website and Pages workflow aligned with release asset contract |
 | [spec/active/ui/SPEC-UI-DESKTOP-SYSTEM.md](../spec/active/ui/SPEC-UI-DESKTOP-SYSTEM.md) | Next-phase UI system | proposed | UI | Keep as active UI reference during redesign |
 | [spec/active/ui/SPEC-UI-TALK-FLOW.md](../spec/active/ui/SPEC-UI-TALK-FLOW.md) | Training/Talk IA proposal | proposed | UI/Product | Extract remaining implementation decisions |
 | [spec/active/asr/SPEC-ASR-WHISPER.md](../spec/active/asr/SPEC-ASR-WHISPER.md) | Long-form ASR spec | proposed | ASR | Consolidate or supersede with [docs/plan/](plan/) content |

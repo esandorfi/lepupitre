@@ -9,6 +9,43 @@ Everything below is copy/paste ready.
 
 ---
 
+## Home page: the three parts of lepupitre.app
+
+Added on 2026-12-26. This section wins over the original proposal below, which described a Markdown home page.
+
+`website/src/pages/index.astro` is a picture launcher: one panel per part, and the whole panel is the link. On a phone the three panels fit on one screen; wide windows show them side by side.
+
+| Panel | Opens | Access | Picture in `website/src/assets/home/` | Made from `docs/images/` |
+|---|---|---|---|---|
+| Desktop | <https://github.com/esandorfi/lepupitre> | public, plus a link to `/downloads/` | `desktop.webp` | `app_screen_26_02_3.png` |
+| PHOTO | <https://photo.lepupitre.app/> | private, sign-in by Cloudflare Access | `photo.webp` (stand-in) | `app_screen_26_02_8.png`, top-right panel |
+| OPS | <https://show.lepupitre.app/> | private, sign-in by Cloudflare Access | `ops.webp` | `app_screen_26_02_8.png`, bottom-right panel |
+
+- To change a name, a text or an address, edit the `parts` list at the top of `index.astro`.
+- To change a picture, replace its file (3:2, 1536x1024 is ideal). The build makes the smaller sizes. `focus` in `parts` says which area stays in view when a phone crops the picture.
+- The page loads nothing from other sites and has no JavaScript.
+
+### Prompt for the PHOTO picture
+
+`photo.webp` shows two people comparing phones, not photos. This prompt makes its replacement, in the style described in `docs/images/README.md`:
+
+```text
+Warm, friendly, hand-painted cartoon / storybook illustration; soft watercolor texture, gentle grain, clean thick
+dark-brown outlines, rounded characters with big eyes and blush cheeks. Warm oranges and ambers, teal accents, cream
+background, soft bokeh glow. Same characters as the "Le Pupitre" series.
+
+Scene: the brown-haired presenter in an orange shirt and the blonde presenter in a blue jacket sort a large collection of
+printed photos together. Photos of landscapes, a birthday, a city and a pet hang on a string with clothes pegs and
+lie across the table; one of them holds a photo up to the light with a magnifying glass, delighted. A tablet on the
+table shows a grid of the same photos.
+
+Composition: 3:2 landscape, 1536x1024. Both faces in the middle band of the picture, one left and one right of centre.
+Keep the lower third simple (table and photos, no faces) because text is laid over it on phones, and the top-right corner
+quiet because a small label sits there. No text, no logos, no play buttons.
+```
+
+---
+
 ## What you’ll get
 
 * `https://<you>.github.io/lepupitre/` → Home
@@ -380,7 +417,7 @@ jobs:
 
 You’ll edit only:
 
-* `website/src/pages/index.md`
+* `website/src/pages/index.astro` (the `parts` list)
 * `website/src/pages/downloads.md`
 
 …and push to `main`. GitHub Actions redeploys automatically. ([docs.astro.build][1])

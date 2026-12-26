@@ -7,7 +7,7 @@ title: Downloads
 
 Installers are loaded from the latest GitHub release assets.
 
-<div id="downloads" class="card">
+<div id="latest-release" class="card">
 Loading latest release...
 </div>
 

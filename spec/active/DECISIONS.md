@@ -246,3 +246,21 @@ Use this file for new architecture, security, IPC, and release decisions.
   - `docs/plan/PLAN-TALKS-VUE3-SOTA.md`
   - `docs/plan/PLAN-UI-FEATURE-RULES-ROLLOUT.md`
   - `spec/active/ui/SPEC-UI-RUNTIME-INPUT-CONTRACT.md`
+
+### DEC-20261226-site-three-part-home
+- Status: accepted
+- Context:
+  - `lepupitre.app` now covers three things: the open-source desktop app, PHOTO (`photo.lepupitre.app`) and OPS (`show.lepupitre.app`).
+  - The home page only presented the desktop app, as text links that were hard to use on a phone.
+- Decision:
+  - Make the home page a picture launcher with one panel per part. The whole panel is the link, and the three fit on one phone screen.
+  - The Desktop panel opens the GitHub repository; installers stay on `/downloads/`.
+  - PHOTO and OPS are listed publicly and marked private. Cloudflare Access guards them; the website holds no login and no private data.
+  - Reuse the `docs/images/` illustrations. PHOTO uses a stand-in until its own picture exists.
+- Consequences:
+  - The names and addresses of the two private apps are visible to anyone who opens the home page.
+  - The site shares its colors and type with the page OPS shows while it wakes up (`lepupitre-ops`, `deploy/waking/worker.js`); change both together.
+  - The home page is an Astro page instead of Markdown, and `sharp` is a direct website dependency for image resizing.
+- Related specs/docs:
+  - `spec/active/site/github-pages.md`
+  - `docs/images/README.md`

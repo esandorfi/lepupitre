@@ -1,7 +1,8 @@
 (async function renderLatestRelease() {
   const owner = "esandorfi";
   const repo = "lepupitre";
-  const container = document.getElementById("downloads");
+  // Not "downloads": Markdown gives that id to the page's heading.
+  const container = document.getElementById("latest-release");
 
   if (!container) {
     return;
