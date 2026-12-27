@@ -250,7 +250,7 @@ Use this file for new architecture, security, IPC, and release decisions.
 ### DEC-20261226-site-three-part-home
 - Status: accepted
 - Context:
-  - `lepupitre.app` now covers three things: the open-source desktop app, PHOTO (`photo.lepupitre.app`) and OPS (`show.lepupitre.app`).
+  - `lepupitre.app` now covers three things: the open-source desktop app, PHOTO (`photo.lepupitre.app`) and OPS (`ops.lepupitre.app`).
   - The home page only presented the desktop app, as text links that were hard to use on a phone.
 - Decision:
   - Make the home page a picture launcher with one panel per part. The whole panel is the link, and the three fit on one phone screen.
