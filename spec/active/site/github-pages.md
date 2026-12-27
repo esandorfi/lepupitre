@@ -19,7 +19,7 @@ Added on 2026-12-26. This section wins over the original proposal below, which d
 |---|---|---|---|---|
 | Desktop | <https://github.com/esandorfi/lepupitre> | public, plus a link to `/downloads/` | `desktop.webp` | `app_screen_26_02_3.png` |
 | PHOTO | <https://photo.lepupitre.app/> | private, sign-in by Cloudflare Access | `photo.webp` (stand-in) | `app_screen_26_02_8.png`, top-right panel |
-| OPS | <https://show.lepupitre.app/> | private, sign-in by Cloudflare Access | `ops.webp` | `app_screen_26_02_8.png`, bottom-right panel |
+| OPS | <https://ops.lepupitre.app/> | private, sign-in by Cloudflare Access | `ops.webp` | `app_screen_26_02_8.png`, bottom-right panel |
 
 - To change a name, a text or an address, edit the `parts` list at the top of `index.astro`.
 - To change a picture, replace its file (3:2, 1536x1024 is ideal). The build makes the smaller sizes. `focus` in `parts` says which area stays in view when a phone crops the picture.

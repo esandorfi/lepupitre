@@ -1,6 +1,6 @@
 # Documentation Status Ledger
 
-Snapshot date: 2026-12-26
+Snapshot date: 2026-12-27
 
 This file tracks what is canonical, proposal-only, and archived.
 
